@@ -1,0 +1,46 @@
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+.navbar {
+    background-color: #222;
+    color: white;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar h2 {
+    margin-left: 10px;
+}
+
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.login a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+a:hover {
+    color: orange;
+}
+
+.content {
+    padding: 10px;
+}
+
+.content h2 {
+    margin-bottom: 5px;
+}
+
+.content p {
+    margin-top: 0;
+}
